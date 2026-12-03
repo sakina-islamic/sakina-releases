@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "0.3.53",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.53/sakina_v53.apk",
-  "sha256": "859c317341a0400511bcb9d5ee049ef82068a621fb23a59420f6260fb0d6c15d",
-  "size": 90754962,
-  "notes": "إصلاح توزيع الكلمات في السطر الأخير من الصفحة: تبقى الكلمة كاملة ولا تتباعد حروفها، ويُوزَّع الفراغ بين الكلمات فقط. وإحكام موضع رقم الآية بعد آخر كلمة فيها."
+  "versionCode": 66,
+  "versionName": "0.3.54",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.54/sakina_v54.apk",
+  "sha256": "50159a2e39fc1fa92ff7e18aea7a85418170dc73382c51e26db008ae4aec7a12",
+  "size": 90823179,
+  "notes": "العرض المطبوع صار يتبع أسطر المصحف المدني كما هي في الطباعة، فلا تنتقل كلمة بين الأسطر، مع تمطيط بين الحروف المتصلة فقط. حجم الخط في هذا العرض يعمل كتكبير: الحجم الافتراضي يملأ الشاشة، والأكبر منه يكبّر الصفحة ويمكن تحريكها أفقيًا."
 }
