@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "0.3.50",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.50/sakina_v50.apk",
-  "sha256": "b04f38e37e079c9301afa379c545da56a2fdf67b76fdec6e382af1f8897a8706",
-  "size": 90742866,
-  "notes": "إشعار وسائط لمشغّل القرآن مع أزرار التحكم، وتبويبات السور والأجزاء والصفحات، وإصلاح عرض الملفات الصوتية المنزّلة، ومعاينة أصوات التذكيرات، وتثبيت تذكير «نفتقدك»، وأسماء عربية كاملة لأصوات الأذان، وتنبيه موقع أوضح مع زر الإعدادات."
+  "versionCode": 63,
+  "versionName": "0.3.51",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.51/sakina_v51.apk",
+  "sha256": "6e4f3dfa56b358a80a47e308c9036788fb908fa58fa00dea01b46ded5eb71558",
+  "size": 90748050,
+  "notes": "قسم التفسير يعرض كل التفاسير الثلاثة والخمسين، وعلامة مكية أو مدنية على كل سورة، وعناوين الصفحة المطبوعة (الجزء واسم السورة) تظهر كاملة داخل حدود الشاشة."
 }
