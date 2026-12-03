@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "0.3.42",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.42/sakina_v42.apk",
-  "sha256": "43dd9f1657ba0ac9d6c5504f2b3e5f4d3a7b7fd85bcfa940b6c428502da91479",
-  "size": 80162567,
-  "notes": "إصلاح عطل الفتح: إزالة التشغيل في الخلفية مؤقتًا"
+  "versionCode": 55,
+  "versionName": "0.3.43",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.43/sakina_v43.apk",
+  "sha256": "5eb85a9b2bb9a373c2bb44c54d00dd23a99337a722af2afaaf0fcd1950dc83be",
+  "size": 80111463,
+  "notes": "إصلاح تجمّد الحفظ، المعاينة، البحث عن القارئ، التذكيرات مفعّلة افتراضيًا، «نفتقدك» يوميًا، وتذييل البطاقة"
 }
