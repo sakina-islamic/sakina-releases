@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "0.3.43",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.43/sakina_v43.apk",
-  "sha256": "5eb85a9b2bb9a373c2bb44c54d00dd23a99337a722af2afaaf0fcd1950dc83be",
-  "size": 80111463,
-  "notes": "إصلاح تجمّد الحفظ، المعاينة، البحث عن القارئ، التذكيرات مفعّلة افتراضيًا، «نفتقدك» يوميًا، وتذييل البطاقة"
+  "versionCode": 56,
+  "versionName": "0.3.44",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.44/sakina_v44.apk",
+  "sha256": "89e7764867b85b2b13babec8fc160c108dd9e97f8a55ebbd15db207889999e64",
+  "size": 80113203,
+  "notes": "إصلاح فشل تنزيل التحديث (٤١٦) وعرض التحديث في صفحة التحديثات"
 }
