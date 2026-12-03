@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "0.3.46",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.46/sakina_v46.apk",
-  "sha256": "ba56620608971177f98d506613870052a0eaaa9cfbe4e060921fa73897508d8b",
-  "size": 90692526,
-  "notes": "تلاوة الأدعية بصوت محمد جمعة، وإطارات لبطاقة الإشعار تختارها من الإعدادات"
+ "versionCode": 59,
+ "versionName": "0.3.47",
+ "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.47/sakina_v47.apk",
+ "sha256": "cdc5053489567b267829c324bb43983ce5a5b84698b9b6719b1ce5a920514c45",
+ "size": 90700410,
+ "notes": "إصلاحات الأذان والعدّ التنازلي، تشخيص التنبيهات، بطاقات الأذكار، تبسيط صفحة المكان والحساب، حفظ عدّ الأذكار يوميًا، قائمة القرّاء الكاملة مع مرتل ومجوّد، وتوحيد لغة التطبيق بالفصحى."
 }
