@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.3.51",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.51/sakina_v51.apk",
-  "sha256": "6e4f3dfa56b358a80a47e308c9036788fb908fa58fa00dea01b46ded5eb71558",
-  "size": 90748050,
-  "notes": "قسم التفسير يعرض كل التفاسير الثلاثة والخمسين، وعلامة مكية أو مدنية على كل سورة، وعناوين الصفحة المطبوعة (الجزء واسم السورة) تظهر كاملة داخل حدود الشاشة."
+  "versionCode": 64,
+  "versionName": "0.3.52",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.52/sakina_v52.apk",
+  "sha256": "fbf16aa9e7e4006eaf6e0571233aedd5e6c3e467fb87af97c5337f5f1cff6cb5",
+  "size": 90753838,
+  "notes": "التنقل بين تبويبات صفحة القرآن (السور والأجزاء والصفحات) بالسحب الأفقي مع مؤشر يتبع السحب. وتحسين النسخة النصية: علامة الآية ملاصقة لآخر كلمة وبأرقام أوضح، ونص مضبوط على الحافتين، وكلمة «سجدة» عند مواضع السجود، ولوحة اسم السورة أكبر، وتقارب أسطر الصفحة."
 }
