@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "0.3.49",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.49/sakina_v49.apk",
-  "sha256": "17a2f23e953eac25f5a2fdc2518fc68cceca1dfd5da16507587a87557234f2ab",
-  "size": 90715750,
-  "notes": "تمرير تلقائي لبطاقات الأذكار كل ٥ ثوانٍ مع إيقافه عند اللمس وخارج الشاشة، ومؤشر من ثلاث نقاط، وتصغير المقاس والمسافات ليظهر محتوى أكثر في كل شاشة."
+  "versionCode": 62,
+  "versionName": "0.3.50",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.50/sakina_v50.apk",
+  "sha256": "b04f38e37e079c9301afa379c545da56a2fdf67b76fdec6e382af1f8897a8706",
+  "size": 90742866,
+  "notes": "إشعار وسائط لمشغّل القرآن مع أزرار التحكم، وتبويبات السور والأجزاء والصفحات، وإصلاح عرض الملفات الصوتية المنزّلة، ومعاينة أصوات التذكيرات، وتثبيت تذكير «نفتقدك»، وأسماء عربية كاملة لأصوات الأذان، وتنبيه موقع أوضح مع زر الإعدادات."
 }
