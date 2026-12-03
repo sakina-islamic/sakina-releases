@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "0.3.41",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.41/sakina_v41.apk",
-  "sha256": "ca1df13d8c045d244397bc94c7c06f11f11d7bcaca8b8ca41cc7561a68fcc87e",
-  "size": 80317592,
-  "notes": "صوتيات القرآن، قسم الأدعية، أذكار أسرع، تلاوة الآيات كاملة في التذكيرات، أزرار استماع، تحسين العبارات"
+  "versionCode": 54,
+  "versionName": "0.3.42",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.42/sakina_v42.apk",
+  "sha256": "43dd9f1657ba0ac9d6c5504f2b3e5f4d3a7b7fd85bcfa940b6c428502da91479",
+  "size": 80162567,
+  "notes": "إصلاح عطل الفتح: إزالة التشغيل في الخلفية مؤقتًا"
 }
