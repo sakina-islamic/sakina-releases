@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "0.3.48",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.48/sakina_v48.apk",
-  "sha256": "43cb9ea9a33d1e7e3b111ef891c0472c20d723ce7c4a12def22e8d93b745aaf1",
-  "size": 90715778,
-  "notes": "شريط تقدّم لتنزيل التحديث، وتنظيف إشعارات التحديث، وتمرير بطاقات الأذكار، وهوامش موحّدة، وحذف التذكيرات اليدوية بتأكيد، وشريط تحكم وسرعة للتلاوة، وخفض صوت التلاوة بدل إيقافها عند الإشعارات، ونصوص متنوعة لتذكير «نفتقدك»."
+  "versionCode": 61,
+  "versionName": "0.3.49",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.49/sakina_v49.apk",
+  "sha256": "17a2f23e953eac25f5a2fdc2518fc68cceca1dfd5da16507587a87557234f2ab",
+  "size": 90715750,
+  "notes": "تمرير تلقائي لبطاقات الأذكار كل ٥ ثوانٍ مع إيقافه عند اللمس وخارج الشاشة، ومؤشر من ثلاث نقاط، وتصغير المقاس والمسافات ليظهر محتوى أكثر في كل شاشة."
 }
