@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "0.3.40",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.40/sakina_v40.apk",
-  "sha256": "232f46f700dddcf9810a3ca360abcf4b639a4a1f29610cb2a4e7b1a0b9e43e75",
-  "size": 80292114,
-  "notes": "• جمل تذكير جديدة لكل المواقف الـ12: آيات قرآنية وأحاديث صحيحة وأذكار، بالتشكيل الكامل\n• صوت رابع جديد «صوت ٤ · خاشع متزن» بنبرة واطئة وصدى خفيف، من إعدادات التذكيرات\n• تحديث صفحة التحديثات لمستودع الإصدارات الجديد"
+  "versionCode": 53,
+  "versionName": "0.3.41",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.41/sakina_v41.apk",
+  "sha256": "ca1df13d8c045d244397bc94c7c06f11f11d7bcaca8b8ca41cc7561a68fcc87e",
+  "size": 80317592,
+  "notes": "صوتيات القرآن، قسم الأدعية، أذكار أسرع، تلاوة الآيات كاملة في التذكيرات، أزرار استماع، تحسين العبارات"
 }
