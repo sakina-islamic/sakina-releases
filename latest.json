@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "0.3.44",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.44/sakina_v44.apk",
-  "sha256": "89e7764867b85b2b13babec8fc160c108dd9e97f8a55ebbd15db207889999e64",
-  "size": 80113203,
-  "notes": "إصلاح فشل تنزيل التحديث (٤١٦) وعرض التحديث في صفحة التحديثات"
+  "versionCode": 57,
+  "versionName": "0.3.45",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.45/sakina_v45.apk",
+  "sha256": "f4e4e97bda6274c3b41b19f15c0b5525630c32884727abefaf7e981ee443b990",
+  "size": 80124807,
+  "notes": "شريط الأذكار، مقطع أذكار لتذكير مخصص، استمرار الصوت مع الإشعارات، ونص الإشعار على الصورة"
 }
