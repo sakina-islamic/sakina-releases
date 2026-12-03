@@ -1,8 +1,8 @@
 {
- "versionCode": 59,
- "versionName": "0.3.47",
- "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.47/sakina_v47.apk",
- "sha256": "cdc5053489567b267829c324bb43983ce5a5b84698b9b6719b1ce5a920514c45",
- "size": 90700410,
- "notes": "إصلاحات الأذان والعدّ التنازلي، تشخيص التنبيهات، بطاقات الأذكار، تبسيط صفحة المكان والحساب، حفظ عدّ الأذكار يوميًا، قائمة القرّاء الكاملة مع مرتل ومجوّد، وتوحيد لغة التطبيق بالفصحى."
+  "versionCode": 60,
+  "versionName": "0.3.48",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.48/sakina_v48.apk",
+  "sha256": "43cb9ea9a33d1e7e3b111ef891c0472c20d723ce7c4a12def22e8d93b745aaf1",
+  "size": 90715778,
+  "notes": "شريط تقدّم لتنزيل التحديث، وتنظيف إشعارات التحديث، وتمرير بطاقات الأذكار، وهوامش موحّدة، وحذف التذكيرات اليدوية بتأكيد، وشريط تحكم وسرعة للتلاوة، وخفض صوت التلاوة بدل إيقافها عند الإشعارات، ونصوص متنوعة لتذكير «نفتقدك»."
 }
