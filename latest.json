@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "0.3.52",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.52/sakina_v52.apk",
-  "sha256": "fbf16aa9e7e4006eaf6e0571233aedd5e6c3e467fb87af97c5337f5f1cff6cb5",
-  "size": 90753838,
-  "notes": "التنقل بين تبويبات صفحة القرآن (السور والأجزاء والصفحات) بالسحب الأفقي مع مؤشر يتبع السحب. وتحسين النسخة النصية: علامة الآية ملاصقة لآخر كلمة وبأرقام أوضح، ونص مضبوط على الحافتين، وكلمة «سجدة» عند مواضع السجود، ولوحة اسم السورة أكبر، وتقارب أسطر الصفحة."
+  "versionCode": 65,
+  "versionName": "0.3.53",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.53/sakina_v53.apk",
+  "sha256": "859c317341a0400511bcb9d5ee049ef82068a621fb23a59420f6260fb0d6c15d",
+  "size": 90754962,
+  "notes": "إصلاح توزيع الكلمات في السطر الأخير من الصفحة: تبقى الكلمة كاملة ولا تتباعد حروفها، ويُوزَّع الفراغ بين الكلمات فقط. وإحكام موضع رقم الآية بعد آخر كلمة فيها."
 }
