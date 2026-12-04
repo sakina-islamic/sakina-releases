@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "0.3.61",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.61/sakina_v61.apk",
-  "sha256": "961e7955e664e56eadd926671c0a7bb614544a2e72150ebb3755fdc2af5188f8",
+  "versionCode": 74,
+  "versionName": "0.3.62",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.62/sakina_v62.apk",
+  "sha256": "77ed3e31f7f66f3661af8949fa804b283b905c6ea20df9c2f46ebf93d1a27c1d",
   "size": 0,
-  "notes": "تصحيح اسم السورة وبيانات الصفحة في الشريط العلوي، وضبط محاذاة الأسطر من اليسار، وإضافة نسبة التكبير مع زر العودة إلى ١٠٠٪."
+  "notes": "تثبيت التحديث عبر مثبّت الحزم مع إظهار سبب الفشل بدقة، وإصلاح فحص التحديثات للإصدارات الكبيرة."
 }
