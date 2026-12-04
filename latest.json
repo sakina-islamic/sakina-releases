@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "0.3.62",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.62/sakina_v62.apk",
-  "sha256": "77ed3e31f7f66f3661af8949fa804b283b905c6ea20df9c2f46ebf93d1a27c1d",
+  "versionCode": 75,
+  "versionName": "0.3.63",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.63/sakina_v63.apk",
+  "sha256": "b62000f42c99000bc05c5b5cb0991e84fc76b5b0194a39921848d5c59bfd1690",
   "size": 0,
-  "notes": "تثبيت التحديث عبر مثبّت الحزم مع إظهار سبب الفشل بدقة، وإصلاح فحص التحديثات للإصدارات الكبيرة."
+  "notes": "رأس كل صفحة في القراءة المتصلة (الجزء والسورة) كما في المصحف المطبوع، وإصلاح فتح قائمة الضغط المطوّل أثناء التكبير بإصبعين."
 }
