@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "0.3.59",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.59/sakina_v59.apk",
-  "sha256": "02414f35ea323e06ef0ca97acdfaa11a58c051f19ed310dc88772d26bb42baac",
-  "size": 112407749,
-  "notes": "تمرير المصحف أخف وأسلس: صفحات المصحف المطبوع في الوضع الليلي صارت جاهزة مسبقًا بدل تلوينها لحظة التقليب، والصفحات التالية تُحمَّل قبل الوصول إليها، وقراءة النص تُجهَّز أمامك قبل ظهورها."
+  "versionCode": 72,
+  "versionName": "0.3.60",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.60/sakina_v60.apk",
+  "sha256": "b6888236f6311eacde3149105f7c0b5fc551476948cde19ec174183750c5ef8b",
+  "size": 113348044,
+  "notes": "هوية سكينة الجديدة: أيقونة التطبيق، وشاشة البداية بالنمط الفاتح والداكن، وعلامة سكينة في أسفل بطاقة الإشعار وبطاقة المشاركة. وتمرير المصحف أخف في الوضع الليلي."
 }
