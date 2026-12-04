@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "0.3.64",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.64/sakina_v64.apk",
-  "sha256": "fb26d761aa538bff8ea20e025e64a737782d35e9c4c961919867a77e238154dd",
+  "versionCode": 77,
+  "versionName": "0.3.65",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.65/sakina_v65.apk",
+  "sha256": "5c5e62df7c85f181be27f8239ac37b7ab22c04ee733db6184c94527c44c2ee2c",
   "size": 0,
-  "notes": "محاذاة أسطر المصحف المتصل من الجهتين مع تلوين التجويد، ورأس كل صفحة يعرض الجزء والحزب والصفحة والسورة، وإزالة المعلومات من الشريط العلوي، وتثبيت التكبير عند ١٠٠٪."
+  "notes": "شريط علوي لكل صفحة: اسم السورة ورقم الصفحة في الوسط، والجزء والحزب والربع على اليمين، والعلامة على اليسار. إصلاح فهرس السور وفتح العلامات داخل المصحف."
 }
