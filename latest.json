@@ -1,8 +1,8 @@
 {
-  "versionCode": 79,
-  "versionName": "0.3.67",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.67/sakina_v67.apk",
-  "sha256": "f608ccdd663105ec95a962d92d5618a9e63d987903b51f8ed05dccb0f38ebe4e",
+  "versionCode": 80,
+  "versionName": "0.3.68",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.68/sakina_v68.apk",
+  "sha256": "ee9b87cc2a303b181bc3b4c677163cd43d869ee386f6c49bb8ff336b5a6548c5",
   "size": 0,
-  "notes": "- تنبيه الشروق بصوت زقزقة عصافير، مع مفتاح تشغيل وإيقاف. - أذكار ما بعد الصلاة تأتي بعد الإقامة. - صور الإشعارات كاملة مع شعار سكينة واسم التطبيق، ومشهد الصباح لأذكار الصباح والمغرب لأذكار المساء. - صورة في إشعارات تشغيل القرآن والأدعية وإشعار التحديث. - إزالة سطر الرابط من صفحة التحديثات وتبسيط صفحة عن التطبيق. "
+  "notes": "- صورة في إشعار تنزيل التحديث مع الحجم والنسبة والسرعة. - تفسير ميسر في سطر واحد تحت الآية، يُفتح كاملاً بالضغط، من التفسير الميسر لمجمع الملك فهد. "
 }
