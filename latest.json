@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "0.3.68",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.68/sakina_v68.apk",
-  "sha256": "ee9b87cc2a303b181bc3b4c677163cd43d869ee386f6c49bb8ff336b5a6548c5",
+  "versionCode": 81,
+  "versionName": "0.3.69",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.69/sakina_v69.apk",
+  "sha256": "614bf8f5d7cb87fa74007aaf312d0c0163c945482fa311ebb51ff3121482c439",
   "size": 0,
-  "notes": "- صورة في إشعار تنزيل التحديث مع الحجم والنسبة والسرعة. - تفسير ميسر في سطر واحد تحت الآية، يُفتح كاملاً بالضغط، من التفسير الميسر لمجمع الملك فهد. "
+  "notes": "- ترويسة الصفحة في المصحف أصبحت سطرًا واحدًا هادئًا بلا إطار: الجزء والحزب والربع، واسم السورة عند متابعتها، كما في مصحف المدينة. - زُيلت النقطة الفاصلة التي كانت تبدو صفرًا بجانب رقم الصفحة. - لوحة اسم السورة أصبحت سطرًا مزخرفًا واحدًا بلا مربع."
 }
