@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "0.3.58",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.58/sakina_v58.apk",
-  "sha256": "8a59d94b0e9a79769af1ba60468d0d1e20b7257f566318c5f6b132c2887d1e9d",
-  "size": 91016149,
-  "notes": "إطار البطاقة الذي تختاره يظهر الآن على كل إشعار، ونص الإشعار يظهر مرة واحدة داخل البطاقة بدل تكراره، والإشعارات بلا نص تعرض البطاقة دون تكرار العنوان."
+  "versionCode": 71,
+  "versionName": "0.3.59",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.59/sakina_v59.apk",
+  "sha256": "02414f35ea323e06ef0ca97acdfaa11a58c051f19ed310dc88772d26bb42baac",
+  "size": 112407749,
+  "notes": "تمرير المصحف أخف وأسلس: صفحات المصحف المطبوع في الوضع الليلي صارت جاهزة مسبقًا بدل تلوينها لحظة التقليب، والصفحات التالية تُحمَّل قبل الوصول إليها، وقراءة النص تُجهَّز أمامك قبل ظهورها."
 }
