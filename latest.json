@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "0.3.57",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.57/sakina_v57.apk",
-  "sha256": "414cd2ccf5b8a78701a677ae90cf03fdeb2f4e8de233d4c08e994edf358d1d21",
-  "size": 91015885,
-  "notes": "قسم الأذكار صار يجمع الأذكار والأدعية معًا مع عدّاد لكل ذكر، وتمرير أسلس في العرض المطبوع، وقرّاء للأدعية، وبطاقات إشعارات بتصميم جديد بخط أميري، واستمرار التلاوة عند فصل السماعات، وتحسين القائمة الجانبية."
+  "versionCode": 70,
+  "versionName": "0.3.58",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.58/sakina_v58.apk",
+  "sha256": "8a59d94b0e9a79769af1ba60468d0d1e20b7257f566318c5f6b132c2887d1e9d",
+  "size": 91016149,
+  "notes": "إطار البطاقة الذي تختاره يظهر الآن على كل إشعار، ونص الإشعار يظهر مرة واحدة داخل البطاقة بدل تكراره، والإشعارات بلا نص تعرض البطاقة دون تكرار العنوان."
 }
