@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "0.3.60",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.60/sakina_v60.apk",
-  "sha256": "b6888236f6311eacde3149105f7c0b5fc551476948cde19ec174183750c5ef8b",
-  "size": 113348044,
-  "notes": "هوية سكينة الجديدة: أيقونة التطبيق، وشاشة البداية بالنمط الفاتح والداكن، وعلامة سكينة في أسفل بطاقة الإشعار وبطاقة المشاركة. وتمرير المصحف أخف في الوضع الليلي."
+  "versionCode": 73,
+  "versionName": "0.3.61",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.61/sakina_v61.apk",
+  "sha256": "961e7955e664e56eadd926671c0a7bb614544a2e72150ebb3755fdc2af5188f8",
+  "size": 113351896,
+  "notes": "تصحيح اسم السورة وبيانات الصفحة في الشريط العلوي، وضبط محاذاة الأسطر من اليسار، وإضافة نسبة التكبير مع زر العودة إلى ١٠٠٪."
 }
