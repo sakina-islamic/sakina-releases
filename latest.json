@@ -3,6 +3,6 @@
   "versionName": "0.3.61",
   "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.61/sakina_v61.apk",
   "sha256": "961e7955e664e56eadd926671c0a7bb614544a2e72150ebb3755fdc2af5188f8",
-  "size": 113351896,
+  "size": 0,
   "notes": "تصحيح اسم السورة وبيانات الصفحة في الشريط العلوي، وضبط محاذاة الأسطر من اليسار، وإضافة نسبة التكبير مع زر العودة إلى ١٠٠٪."
 }
