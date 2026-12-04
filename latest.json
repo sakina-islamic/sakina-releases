@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "0.3.54",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.54/sakina_v54.apk",
-  "sha256": "50159a2e39fc1fa92ff7e18aea7a85418170dc73382c51e26db008ae4aec7a12",
-  "size": 90823179,
-  "notes": "العرض المطبوع صار يتبع أسطر المصحف المدني كما هي في الطباعة، فلا تنتقل كلمة بين الأسطر، مع تمطيط بين الحروف المتصلة فقط. حجم الخط في هذا العرض يعمل كتكبير: الحجم الافتراضي يملأ الشاشة، والأكبر منه يكبّر الصفحة ويمكن تحريكها أفقيًا."
+  "versionCode": 69,
+  "versionName": "0.3.57",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.57/sakina_v57.apk",
+  "sha256": "414cd2ccf5b8a78701a677ae90cf03fdeb2f4e8de233d4c08e994edf358d1d21",
+  "size": 91015885,
+  "notes": "قسم الأذكار صار يجمع الأذكار والأدعية معًا مع عدّاد لكل ذكر، وتمرير أسلس في العرض المطبوع، وقرّاء للأدعية، وبطاقات إشعارات بتصميم جديد بخط أميري، واستمرار التلاوة عند فصل السماعات، وتحسين القائمة الجانبية."
 }
