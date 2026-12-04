@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "0.3.63",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.63/sakina_v63.apk",
-  "sha256": "b62000f42c99000bc05c5b5cb0991e84fc76b5b0194a39921848d5c59bfd1690",
+  "versionCode": 76,
+  "versionName": "0.3.64",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.64/sakina_v64.apk",
+  "sha256": "fb26d761aa538bff8ea20e025e64a737782d35e9c4c961919867a77e238154dd",
   "size": 0,
-  "notes": "رأس كل صفحة في القراءة المتصلة (الجزء والسورة) كما في المصحف المطبوع، وإصلاح فتح قائمة الضغط المطوّل أثناء التكبير بإصبعين."
+  "notes": "محاذاة أسطر المصحف المتصل من الجهتين مع تلوين التجويد، ورأس كل صفحة يعرض الجزء والحزب والصفحة والسورة، وإزالة المعلومات من الشريط العلوي، وتثبيت التكبير عند ١٠٠٪."
 }
