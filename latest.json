@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v1.0.6/sakina_v1.0.6.apk",
-  "sha256": "4854e64778d086ff2acd896f46e03ab439d0a1e7e3a673fdc21d5995b20d4311",
-  "size": 114302323,
-  "notes": "- القراءة بالصفحات صارت الوضع الافتراضي في نص المصحف، مع رأس الصفحة ثابتًا في أعلاها\n- التمرير المتصل باقٍ كخيار في إعدادات القارئ\n- تمرير وتكبير أسرع، وبطاقة «سرعة التطبيق» في استكشاف الأخطاء"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v1.0.7/sakina_v1.0.7.apk",
+  "sha256": "896de5a4b57de1d7ea04808d7eb589d749cc728f9ea5d772ca1a3df8780bb377",
+  "size": 114302879,
+  "notes": "- تباعد الأسطر في القراءة بالصفحات يتبع إعداد القارئ نفسه\n- القفز من البحث أو من العلامة يقلب الصفحات حتى تظهر الآية نفسها"
 }
