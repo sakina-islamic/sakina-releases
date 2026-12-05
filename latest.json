@@ -1,8 +1,8 @@
 {
- "versionCode": 85,
- "versionName": "0.3.73",
- "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.73/sakina_v73.apk",
- "sha256": "8074d688a7742abfe1c111eca326d6979937e7cb52f741bac2c4c7db508fb66c",
+ "versionCode": 86,
+ "versionName": "0.3.74",
+ "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.74/sakina_v74.apk",
+ "sha256": "b400ac9581ee39a778bc0534899179c5cfe7bdad0fb0ec7b76b73f7ff06e7fe3",
  "size": 0,
- "notes": "- مشاركة التطبيق من صفحة «عن التطبيق»: مشاركة ملف التثبيت نفسه، أو مشاركة رابط التنزيل.\n- إذا تعذّر فتح مشاركة الملف على الجهاز، يُشارك رابط التنزيل تلقائيًا مع تنبيه بالعربية."
+ "notes": "- مشاركة ملف التثبيت باسم التطبيق: يُشارَك الملف باسم sakina_v0.3.74.apk بدلًا من base.apk، ويُحذف النسخ المؤقت بعد المشاركة.\n- إذا تعذّر تجهيز النسخة (لا مساحة مثلًا)، يُشارَك الملف المثبَّت كما هو مع تنبيه بالعربية."
 }
