@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v1.0.7/sakina_v1.0.7.apk",
-  "sha256": "896de5a4b57de1d7ea04808d7eb589d749cc728f9ea5d772ca1a3df8780bb377",
-  "size": 114302879,
-  "notes": "- تباعد الأسطر في القراءة بالصفحات يتبع إعداد القارئ نفسه\n- القفز من البحث أو من العلامة يقلب الصفحات حتى تظهر الآية نفسها"
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v1.0.8/sakina_v1.0.8.apk",
+  "sha256": "810489277ce7f85894e5da1c5444d7546afd14ae4d5a646f79bf405b364a9a57",
+  "size": 114303951,
+  "notes": "- في القراءة بالصفحات تنتهي كل صفحة عند نهاية سطر كامل، والفراغ الباقي هامش"
 }
