@@ -1,8 +1,8 @@
 {
- "versionCode": 84,
- "versionName": "0.3.72",
- "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.72/sakina_v72.apk",
- "sha256": "53199f5f3fdd2ead3c6e7c81d9faac9320d219417ed3c938aef03fb8988a7905",
+ "versionCode": 85,
+ "versionName": "0.3.73",
+ "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v0.3.73/sakina_v73.apk",
+ "sha256": "8074d688a7742abfe1c111eca326d6979937e7cb52f741bac2c4c7db508fb66c",
  "size": 0,
- "notes": "- وضع الصفحات المطبوعة: صفحة المصحف بعرض الشاشة كاملًا، وإطار الصفحة يصل إلى حافتي الشاشة، مع تقليب الصفحات بالسحب وتكبير وملء الشاشة.\n- علامة الحزب والربع في الهامش الخارجي بخط أصغر، وإعادة رمز ۞ داخل النص."
+ "notes": "- مشاركة التطبيق من صفحة «عن التطبيق»: مشاركة ملف التثبيت نفسه، أو مشاركة رابط التنزيل.\n- إذا تعذّر فتح مشاركة الملف على الجهاز، يُشارك رابط التنزيل تلقائيًا مع تنبيه بالعربية."
 }
