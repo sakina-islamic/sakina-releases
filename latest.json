@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v1.0.5/sakina_v1.0.5.apk",
-  "sha256": "9cb41974798d20267803b1601c491c7c54d5b579ec0a30c7ea2d90394b9312ab",
-  "size": 114289679,
-  "notes": "- تمرير وتكبير أسرع في شاشة المصحف\n- فتح أسرع للمصحف والإعدادات ومنتقي الأذان والتذكيرات\n- بطاقة «سرعة التطبيق» في استكشاف الأخطاء: زمن كل شاشة بالمللي ثانية"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/sakina-islamic/sakina-releases/releases/download/v1.0.6/sakina_v1.0.6.apk",
+  "sha256": "4854e64778d086ff2acd896f46e03ab439d0a1e7e3a673fdc21d5995b20d4311",
+  "size": 114302323,
+  "notes": "- القراءة بالصفحات صارت الوضع الافتراضي في نص المصحف، مع رأس الصفحة ثابتًا في أعلاها\n- التمرير المتصل باقٍ كخيار في إعدادات القارئ\n- تمرير وتكبير أسرع، وبطاقة «سرعة التطبيق» في استكشاف الأخطاء"
 }
